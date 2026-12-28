@@ -1,0 +1,537 @@
+<!doctype html>
+<html lang="pt" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyTester.app — Teste Fechado Google Play 14 Dias e Comunidade TestFlight</title>
+    <meta name="description" content="Em breve: Valide testes fechados de 14 dias no Google Play e builds TestFlight do iOS com testadores globais reais. Check-ins diários UTC e relatórios PDF/CSV." />
+    <meta name="keywords" content="teste fechado Google Play 14 dias, 20 testadores Google Play, testadores TestFlight iOS, comunidade beta mobile, acesso à produção Play Console, relatório de conformidade" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <meta name="author" content="MyTester.app" />
+    <meta name="theme-color" content="#F6F7FB" />
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="canonical" href="https://mytester.app/pt/" />
+    <link rel="alternate" hreflang="en" href="https://mytester.app/" />
+    <link rel="alternate" hreflang="tr" href="https://mytester.app/tr/" />
+    <link rel="alternate" hreflang="es" href="https://mytester.app/es/" />
+    <link rel="alternate" hreflang="de" href="https://mytester.app/de/" />
+    <link rel="alternate" hreflang="fr" href="https://mytester.app/fr/" />
+    <link rel="alternate" hreflang="pt" href="https://mytester.app/pt/" />
+    <link rel="alternate" hreflang="x-default" href="https://mytester.app/" />
+
+    <!-- OpenGraph -->
+    <meta property="og:site_name" content="MyTester.app" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:locale:alternate" content="en_US" />
+    <meta property="og:locale:alternate" content="tr_TR" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:locale:alternate" content="de_DE" />
+    <meta property="og:locale:alternate" content="fr_FR" />
+    <meta property="og:url" content="https://mytester.app/pt/" />
+    <meta property="og:title" content="MyTester.app — Comunidade Global de Testes de Apps Pré-Lançamento" />
+    <meta property="og:description" content="Complete testes fechados de 14 dias no Google Play e builds iOS TestFlight com testadores verificados e relatórios PDF/CSV." />
+    <meta property="og:image" content="https://mytester.app/og-card.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1280" />
+    <meta property="og:image:height" content="720" />
+    <meta property="og:image:alt" content="MyTester.app — Rede Global de iOS TestFlight e Teste Fechado Google Play" />
+
+    <!-- Twitter / X -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="MyTester.app — Comunidade Global de Testes de Apps Pré-Lançamento" />
+    <meta name="twitter:description" content="Complete testes fechados de 14 dias no Google Play e builds iOS TestFlight com testadores verificados e relatórios PDF/CSV." />
+    <meta name="twitter:image" content="https://mytester.app/og-card.jpg" />
+    <meta name="twitter:image:alt" content="MyTester.app — Rede Global de iOS TestFlight e Teste Fechado Google Play" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "MyTester.app",
+      "url": "https://mytester.app",
+      "logo": "https://mytester.app/assets/logo.png"
+    },
+    {
+      "@type": "WebSite",
+      "name": "MyTester.app",
+      "url": "https://mytester.app/pt/",
+      "inLanguage": "pt"
+    },
+    {
+      "@type": "WebApplication",
+      "name": "MyTester.app",
+      "url": "https://mytester.app/pt/",
+      "image": "https://mytester.app/og-card.jpg",
+      "applicationCategory": "DeveloperApplication",
+      "operatingSystem": "All",
+      "inLanguage": [
+        "en",
+        "tr",
+        "es",
+        "de",
+        "fr",
+        "pt"
+      ],
+      "description": "Em breve: Valide testes fechados de 14 dias no Google Play e builds TestFlight do iOS com testadores globais reais. Check-ins diários UTC e relatórios PDF/CSV.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como o MyTester.app ajuda no teste fechado de 14 dias do Google Play?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O MyTester.app conecta você a testadores reais de várias regiões que entram no seu teste fechado, fazem check-ins diários UTC com capturas opcionais por 14 dias e enviam feedback estruturado. Você exporta tudo em CSV ou PDF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Posso testar apps iOS no TestFlight também?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Suportamos iOS TestFlight, teste fechado do Google Play e lançamentos duplos (iOS e Android) em um só painel."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso publicar um app para participar?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Escolha o modo Apenas Testador para testar apps, reportar bugs e ganhar XP, emblemas, créditos e recompensas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O MyTester.app é gratuito?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. O plano Community é gratuito ($0). Pacotes opcionais de pagamento único estarão disponíveis para recrutar testadores mais rápido."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+  </head>
+  <body>
+    <div class="ambient-bg" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="/pt/" class="brand-link" aria-label="Início MyTester.app">
+          <span class="brand-logo-wrap">
+            <img src="/assets/logo.png" alt="MyTester.app Logo" />
+          </span>
+        </a>
+
+        <nav class="header-nav" aria-label="Menu principal">
+          <a href="#how-it-works">Como funciona</a>
+          <a href="#features">Recursos</a>
+          <a href="#platforms">Plataformas</a>
+          <a href="#pricing">Preços</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+
+        <div class="header-actions">
+          <label class="lang-switch" aria-label="Idioma">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="10"></circle>
+              <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+            </svg>
+            <select id="lang-select" class="lang-select" aria-label="Idioma">
+              <option value="/">EN</option>
+              <option value="/tr/">TR</option>
+              <option value="/es/">ES</option>
+              <option value="/de/">DE</option>
+              <option value="/fr/">FR</option>
+              <option value="/pt/" selected>PT</option>
+            </select>
+          </label>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Alternar tema escuro" title="Alternar tema escuro">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+            </svg>
+          </button>
+          <a href="#waitlist" class="btn btn-primary btn-sm">Lista de espera</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="waitlist">
+        <div class="container hero-grid">
+          <div>
+            <div class="status-pill">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span>Em breve · Acesso antecipado aberto</span>
+            </div>
+
+            <h1>
+              Lance apps validados com <span class="text-gradient">testadores globais verificados</span>
+            </h1>
+
+            <p class="hero-lead">MyTester.app é a comunidade pré-lançamento criada para <strong>testes fechados de 14 dias no Google Play</strong> e grupos <strong>iOS App Store TestFlight</strong>. Acompanhe check-ins diários UTC, receba feedback multilíngue e exporte relatórios prontos para as lojas.</p>
+
+            <div class="waitlist-card">
+              <div class="waitlist-role-row" role="group" aria-label="Entrar como">
+                <button type="button" class="role-chip" data-role="developer" data-active="true">Desenvolvedor &amp; Testador</button>
+                <button type="button" class="role-chip" data-role="tester" data-active="false">Apenas Testador</button>
+              </div>
+
+              <form id="waitlist-form" class="waitlist-form" data-endpoint="https://script.google.com/macros/s/AKfycbzrTkUKAQzE4gMPE2PFS1AxCVM7ho6Pg9iuG8xMMzIlyYHUcsCjzAtJidnjGCJzpEo/exec">
+                <input type="hidden" id="waitlist-role" value="developer" />
+                <input
+                  type="email"
+                  name="email"
+                  required
+                  autocomplete="email"
+                  placeholder="Digite seu e-mail para acesso antecipado..."
+                  aria-label="Seu e-mail"
+                />
+                <button type="submit" class="btn btn-primary">Avise-me</button>
+              </form>
+
+              <div id="waitlist-success" class="form-success" role="status" aria-live="polite">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                <span>Você entrou na lista! Avisaremos assim que o MyTester.app estiver no ar.</span>
+              </div>
+
+              <div class="waitlist-meta">
+                <span>Plano Community gratuito incluído</span>
+                <span>&middot;</span>
+                <span>Sem spam, apenas convite de lançamento</span>
+              </div>
+            </div>
+
+            <div class="trust-row">
+              <span class="trust-pill">Check-ins UTC 14 dias</span>
+              <span class="trust-pill">TestFlight &amp; Play Console</span>
+              <span class="trust-pill">Relatórios PDF &amp; CSV</span>
+              <span class="trust-pill">9 Idiomas</span>
+            </div>
+          </div>
+
+          <aside class="preview-card" aria-label="Prévia de conformidade de 14 dias">
+            <div class="preview-header">
+              <div class="app-identity">
+                <div class="app-squircle" aria-hidden="true">P</div>
+                <div>
+                  <div class="app-name">PulseFlow Habit Tracker</div>
+                  <div class="app-sub">v1.4.2 &middot; Google Play &amp; iOS</div>
+                </div>
+              </div>
+              <span class="badge-verified">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M20 6 9 17l-5-5"></path>
+                </svg>
+                Coorte Ativa
+              </span>
+            </div>
+
+            <div class="preview-metrics">
+              <div class="metric-box">
+                <div class="metric-label">Testadores</div>
+                <div class="metric-value">20/20</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Progresso</div>
+                <div class="metric-value">Dia 12</div>
+              </div>
+              <div class="metric-box">
+                <div class="metric-label">Feedback</div>
+                <div class="metric-value">34</div>
+              </div>
+            </div>
+
+            <div class="punch-label">
+              <span>Sequência Verificada de 14 Dias (UTC)</span>
+              <span>86% pronto</span>
+            </div>
+
+            <div class="punch-grid" aria-hidden="true">
+              <div class="punch-day done">D1</div>
+              <div class="punch-day done">D2</div>
+              <div class="punch-day done">D3</div>
+              <div class="punch-day done">D4</div>
+              <div class="punch-day done">D5</div>
+              <div class="punch-day done">D6</div>
+              <div class="punch-day done">D7</div>
+              <div class="punch-day done">D8</div>
+              <div class="punch-day done">D9</div>
+              <div class="punch-day done">D10</div>
+              <div class="punch-day done">D11</div>
+              <div class="punch-day today">D12</div>
+              <div class="punch-day">D13</div>
+              <div class="punch-day">D14</div>
+            </div>
+
+            <div class="preview-footer">
+              <div style="display:flex;align-items:center;gap:10px;">
+                <div class="avatar-stack" aria-hidden="true">
+                  <span class="avatar-dot" style="background:#0B78E5;">TR</span>
+                  <span class="avatar-dot" style="background:#4F3EF5;">DE</span>
+                  <span class="avatar-dot" style="background:#7B1CE8;">US</span>
+                  <span class="avatar-dot" style="background:#0F8A5F;">JP</span>
+                </div>
+                <span>Verificado em 6 regiões</span>
+              </div>
+              <span class="export-tag">PDF / CSV</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="band" id="how-it-works">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Como Funciona</span>
+            <h2>Do convite beta à aprovação em produção em 3 passos</h2>
+            <p>Chega de grupos inativos. Organize cada teste pré-lançamento com comprovação diária e documentação clara.</p>
+          </div>
+          <div class="steps-grid">
+            <article class="step-card">
+              <div class="step-num">01</div>
+              <h3>Envie seu link de teste</h3>
+              <p>Adicione seu link de teste fechado do Google Play ou TestFlight do iOS, defina a meta de testadores, regiões e recompensas.</p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">02</div>
+              <h3>Receba check-ins diários verificados</h3>
+              <p>Testadores globais registram sessões diárias em UTC com captura de tela opcional e feedback estruturado de UX, desempenho e bugs.</p>
+            </article>
+            <article class="step-card">
+              <div class="step-num">03</div>
+              <h3>Exporte seu relatório de conformidade</h3>
+              <p>Gere arquivos CSV e relatórios PDF imprimíveis com resumo de testadores ativos, sessões verificadas e bugs resolvidos.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="features">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Feito Para Lançamentos</span>
+            <h2>Tudo que devs indie e QA precisam antes do dia 1</h2>
+            <p>Projetado para a política de 14 dias do Google Play e fluxos de feedback do Apple TestFlight.</p>
+          </div>
+          <div class="features-grid">
+            <article class="feature-card">
+              <div class="feature-icon green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"></path><path d="m9 12 2 2 4-4"></path></svg>
+              </div>
+              <h3>Rastreamento de 14 Dias</h3>
+              <p>Monitore a sequência diária em UTC de cada testador para cumprir as exigências do Google Play sem imprevistos.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="14" height="20" x="5" y="2" rx="2"></rect><path d="M12 18h.01"></path></svg>
+              </div>
+              <h3>Validação por Captura de Tela</h3>
+              <p>Revise provas visuais enviadas nos testes diários e aprove sessões reais com um clique.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              </div>
+              <h3>9 Idiomas e Tradução em 1 Clique</h3>
+              <p>Colete feedback da Europa, Américas, MENA e Ásia-Pacífico e leia tudo no seu idioma instantaneamente.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon green">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="m9 15 2 2 4-4"></path></svg>
+              </div>
+              <h3>Relatórios PDF e CSV</h3>
+              <p>Exporte tabelas de participação e registros de feedback prontos para revisões internas e submissões nas lojas.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon blue">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path><path d="M4 22h16"></path><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path></svg>
+              </div>
+              <h3>XP, Emblemas e Recompensas</h3>
+              <p>Mantenha a retenção durante os 14 dias com créditos, códigos promocionais, rankings e recompensas.</p>
+            </article>
+            <article class="feature-card">
+              <div class="feature-icon">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M22 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              </div>
+              <h3>Modo Recíproco ou Só Testador</h3>
+              <p>Ganhe créditos testando outros apps para impulsionar seu lançamento, ou participe apenas como testador.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="platforms">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Multiplataforma</span>
+            <h2>Uma comunidade para Google Play e iOS App Store</h2>
+          </div>
+          <div class="platform-grid">
+            <article class="platform-card">
+              <span class="platform-tag android">Teste Fechado Google Play</span>
+              <h3>Alcance os 14 dias para acesso à produção</h3>
+              <p>Mantenha testadores reais de Android ativos por 14 dias com lembretes diários UTC e comprovação verificável.</p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Cartão estruturado de 14 dias por testador</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Classificação de falhas, severidade e conformidade</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Relatórios baixáveis em CSV e PDF imprimível</span></li>
+              </ul>
+            </article>
+            <article class="platform-card">
+              <span class="platform-tag ios">iOS App Store TestFlight</span>
+              <h3>Feedback beta global antes da App Review</h3>
+              <p>Compartilhe seu link do TestFlight com usuários de iPhone e iPad em diferentes fusos horários para polir seu app.</p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Onboarding direto via TestFlight e códigos de convite</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Insights de UX traduzidos com um clique</span></li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"></path></svg><span>Coortes iOS e Android em um único painel</span></li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="pricing">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">Preços Planejados</span>
+            <h2>Comece grátis com a comunidade e escale ao lançar</h2>
+            <p>Pacotes transparentes de pagamento único para desenvolvedores indie e lançamentos duplos.</p>
+          </div>
+          <div class="pricing-grid">
+            <article class="price-card">
+              <div class="price-name">Community</div>
+              <div class="price-desc">Testes recíprocos com créditos</div>
+              <div class="price-amount">
+                <strong>$0</strong>
+                <span>/ para sempre</span>
+              </div>
+              <ul class="price-specs">
+                <li>Até 20 testadores · 14 dias</li>
+                <li>Check-ins diários UTC</li>
+                <li>XP e recompensas de crédito</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-secondary btn-sm">Garantir Grátis</a>
+            </article>
+            <article class="price-card featured">
+              <span class="price-badge">Mais Popular</span>
+              <div class="price-name">Play 14</div>
+              <div class="price-desc">Teste fechado focado no Google Play</div>
+              <div class="price-amount">
+                <strong>$39</strong>
+                <span>pagamento único</span>
+              </div>
+              <ul class="price-specs">
+                <li>20 testadores alvo · 14 dias</li>
+                <li>2 impulsos prioritários incluídos</li>
+                <li>Retenção com recompensas</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-primary btn-sm">Acesso Antecipado</a>
+            </article>
+            <article class="price-card">
+              <div class="price-name">Pro Dual</div>
+              <div class="price-desc">iOS TestFlight e Google Play juntos</div>
+              <div class="price-amount">
+                <strong>$79</strong>
+                <span>pagamento único</span>
+              </div>
+              <ul class="price-specs">
+                <li>30 testadores alvo · 14 dias</li>
+                <li>5 impulsos prioritários incluídos</li>
+                <li>Exportação completa PDF e CSV</li>
+              </ul>
+              <a href="#waitlist" class="btn btn-secondary btn-sm">Acesso Antecipado</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band" id="faq">
+        <div class="container">
+          <div class="section-head">
+            <span class="section-kicker">FAQ</span>
+            <h2>Perguntas frequentes</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item" open>
+              <summary>
+                <span>Como o MyTester.app ajuda no teste fechado de 14 dias do Google Play?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-body">O MyTester.app conecta você a testadores reais de várias regiões que entram no seu teste fechado, fazem check-ins diários UTC com capturas opcionais por 14 dias e enviam feedback estruturado. Você exporta tudo em CSV ou PDF.</div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>Posso testar apps iOS no TestFlight também?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-body">Sim. Suportamos iOS TestFlight, teste fechado do Google Play e lançamentos duplos (iOS e Android) em um só painel.</div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>Preciso publicar um app para participar?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-body">Não. Escolha o modo Apenas Testador para testar apps, reportar bugs e ganhar XP, emblemas, créditos e recompensas.</div>
+            </details>
+            <details class="faq-item">
+              <summary>
+                <span>O MyTester.app é gratuito?</span>
+                <span class="faq-plus" aria-hidden="true">+</span>
+              </summary>
+              <div class="faq-body">Sim. O plano Community é gratuito ($0). Pacotes opcionais de pagamento único estarão disponíveis para recrutar testadores mais rápido.</div>
+            </details>
+          </div>
+        </div>
+      </section>
+
+      <section class="container" style="padding: 20px 20px 56px;">
+        <div class="cta-banner">
+          <h2>Seja o primeiro quando abrirmos as portas</h2>
+          <p>Junte-se a desenvolvedores indie e testadores QA que estão preparando lançamentos mais tranquilos no Google Play e App Store.</p>
+          <a href="#waitlist" class="btn btn-white">Quero Acesso Antecipado</a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div>&copy; 2026 <strong>MyTester.app</strong> &middot; Comunidade Global de Testes de Apps Pré-Lançamento</div>
+        <div class="footer-links">
+          <a href="/" hreflang="en">English</a>
+          <a href="/tr/" hreflang="tr">Türkçe</a>
+          <a href="/es/" hreflang="es">Español</a>
+          <a href="/de/" hreflang="de">Deutsch</a>
+          <a href="/fr/" hreflang="fr">Français</a>
+        </div>
+      </div>
+    </footer>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>
